@@ -1,6 +1,6 @@
 # Beads for Mirador
 
-A [Mirador](https://github.com/sodre90/mirador) plugin: the [beads](https://github.com/gastownhall/beads) of a workspace (its epics, issues and memories) in a tab beside the chat, where you see what's going on, change it in a click and hand work to the agent.
+A [Mirador](https://github.com/getmirador/mirador) plugin: the [beads](https://github.com/gastownhall/beads) of a workspace (its epics, issues and memories) in a tab beside the chat, where you see what's going on, change it in a click and hand work to the agent.
 
 ![The Now board: in progress, ready, blocked and done](docs/now.png)
 
@@ -26,7 +26,7 @@ A [Mirador](https://github.com/sodre90/mirador) plugin: the [beads](https://gith
 
 Everything goes through the `bd` on your computer, as your agents' writes do. The plugin keeps no copy of the database. It needs Mirador with plugin API 7, and is tested with bd 1.3. For the timeline and the activity feed, turn on bd's events journal with `bd config set events-journal true`.
 
-To install it, add `https://github.com/sodre90/mirador-beads-ui.git` in Settings → Plugins.
+To install it, add `https://github.com/getmirador/mirador-beads-ui.git` in Settings → Plugins.
 
 ## Developing
 
